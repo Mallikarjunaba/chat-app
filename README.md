@@ -1,9 +1,11 @@
 
 # Chat App
 
-![Chat app screenshots](screenshots/chat.png)
+![Chat app screenshots](screenshots/start.png)
+![Chat app screenshots](screenshots/stranger.png)
+![Chat app screenshots](screenshots/grouup.png)
 
-A real-time group chat built with Python (FastAPI) and WebSockets.
+A real-time group chat and chat with stranger built with Python (FastAPI) and WebSockets.
 
 ## Features
 
@@ -35,6 +37,7 @@ A real-time group chat built with Python (FastAPI) and WebSockets.
 
 ## Planned Features
 
-- Better UI and mobile layout
-- Chat rooms
-- Message history
+- Group chat room with message history
+- One-on-one chat with random strangers, with a Next button
+- Typing indicator
+- Usernames and join/leave notices
