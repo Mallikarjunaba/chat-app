@@ -1,4 +1,7 @@
+
 # Chat App
+
+![Chat app screenshots](screenshots/chat.png)
 
 A real-time group chat built with Python (FastAPI) and WebSockets.
 
